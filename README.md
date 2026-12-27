@@ -1,4 +1,4 @@
-Racket Arena - Sports Court Booking System 🏸
+
 
 A robust web-based application designed to streamline the management of sports court reservations. This system features separate portals for customers and staff, real-time availability checking, and an efficient workflow for assigning courts to booking requests.
 
